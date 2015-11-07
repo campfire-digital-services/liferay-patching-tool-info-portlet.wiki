@@ -44,7 +44,13 @@ Patching tool batch script cannot find java runtime (eg. java.exe).
 
 ### Solution(s)
 
-#### Solution 1 - Remove JRE check in patching tool batch script (MS Windows + Liferay Portal 6.1)
+#### Solution 1 - Add Oracle JDK or Oracle JRE to global or user path
+
+* For Microsoft Windows - Add Oracle JDK or Oracle JRE to global environment PATH
+
+* For Unix / Linux / Mac OS X - Add add Oracle JDK or Oracle JRE to system or user PATH
+
+#### Solution 2 - Remove JRE check in patching tool batch script (MS Windows + Liferay Portal 6.1)
 
 * Update patching tool batch script
 
