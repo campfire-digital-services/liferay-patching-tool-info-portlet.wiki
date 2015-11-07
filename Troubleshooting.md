@@ -1,0 +1,38 @@
+# Known Issues
+
+## Issue - Oracle JDK-7186737 - JVM launch due to parallel garbage collection
+
+###  Overview 
+
+Oracle JDK-7186737 can trigger the patching tool external process to fail.
+
+* [Oracle JDK-7186737 - JVM launch due to parallel garbage collection](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=7186737)
+
+Sample Portal Log Error:
+
+`Error occurred during initialization of VM, Unable to allocate 49152KB bitmaps for parallel garbage collection for the requested 1572864KB heap., "error code: 1"]`
+`Error: Could not create the Java Virtual Machine., Error: A fatal exception has occurred. Program will exit.]`
+
+
+### Solution
+
+1/ Update Liferay Portal JVM max heaps size
+
+* Update LIFERAY_HOME/tomcat/setenv.bat
+
+* Increase max heap size
+
+2/ Remove JRE check in patching tool batch script
+
+* Update LIFERAY_HOME/patching-tool/patching-tool.bat
+
+* Insert GC setting "-XX:+UseSerialGC"
+
+FROM
+
+`java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m -jar lib\patching-tool.jar %*`
+
+TO
+
+`java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m  -XX:+UseSerialGC  -jar lib\patching-tool.jar %*`
+
