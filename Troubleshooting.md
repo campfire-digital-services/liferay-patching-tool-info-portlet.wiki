@@ -4,7 +4,13 @@
 
 ######  Overview 
 
-Oracle JDK-7186737 can trigger the patching tool external process to fail.
+The Oracle JDK may fail to run under some runtime environments due to heap or garbage collection settings.
+
+The patching tool portlet runs a process which launches the patching tool portlet script which in turn runs another JVM. 
+
+Under Microsoft Windows, the parent JVM (eg. Apache Tomcat + Liferay Portal) may fail to launch a new JVM from inside the patching tool script.
+
+This is a known issue and outlined in Oracle support ticket Oracle JDK-7186737.
 
 * [Oracle JDK-7186737 - JVM launch due to parallel garbage collection](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=7186737)
 
@@ -19,7 +25,15 @@ Sample Portal Log Error:
 
 * Update LIFERAY_HOME/tomcat/setenv.bat
 
-* Increase max heap size
+* Increase max heap size and permgen size
+
+FROM
+
+set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx1024m -XX:MaxPermSize=256m"
+
+TO
+
+set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx2048m -XX:MaxPermSize=512m"
 
 ######## Solution 2 - Update patching tool batch script
 
