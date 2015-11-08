@@ -6,6 +6,8 @@ The patching tool script requires the PATH to a valid JRE or JDK.
 
 _NOTE: For Microsoft Windows, the default Java command in folder "C:\Windows\System32" does not behave as expected, hence the need for an explicit PATH to a JRE or JDK._
 
+_NOTE: The Oracle JRE or Oracle JDK is recommended. The OpenJDK presents unexpected issues._
+
 ### Unix / Linux / Mac OS X
 
 * Edit system profile or user profile resource script (eg. .bashrc)
