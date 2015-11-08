@@ -1,4 +1,4 @@
-## Configuration
+## Configuration - Operating Systems
 
 ### Unix / Linux / Mac OS X
 
@@ -24,3 +24,44 @@ eg.
 
 * How to set java_home on Windows 10?
 ** http://www.mkyong.com/java/how-to-set-java_home-on-windows-10/
+
+## Configuration - Liferay Portal
+
+## Liferay Portal 6.1 EE + Microsoft Windows
+
+Liferay Portal 6.1 is packaged with Oracle JRE 1.6.x which can present runtime issues.
+
+### Remove Liferay Portal Default JRE from PATH
+
+* Update patching tool batch script
+* Remove JRE_HOME setup in patching tool batch script to ensure Liferay Portal is hosted by JRE or JDK defined on PATH and not the JRE packaged with Liferay Portal 6.1
+
+#### LIFERAY_HOME/tomcat-xxx/setenv.bat
+
+From
+
+    if exist "%CATALINA_HOME%/jre1.6.0_20/win" (
+            if not "%JAVA_HOME%" == "" (
+                    set JAVA_HOME=
+            )
+
+            set "JRE_HOME=%CATALINA_HOME%/jre1.6.0_20/win"
+    )
+
+    set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx1024m -XX:MaxPermSize=256m"
+
+To
+
+    set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx1024m -XX:MaxPermSize=256m"
+
+
+## Liferay Portal 6.2 EE
+
+Pending
+
+## Liferay Portal 7.0 EE
+
+Pending.
+
+
+
