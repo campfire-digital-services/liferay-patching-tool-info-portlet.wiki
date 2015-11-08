@@ -1,6 +1,6 @@
 ## Overview
 
-The Liferay Patching Tool Info portlet captures details from the Liferay Portal Enterprise Edition (EE) patching tool and displays those details in the portlet view.
+The Liferay Patching Tool Info portlet captures details from the Liferay Portal Enterprise Edition (EE) [patching tool](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en) and displays those details in the portlet view.
 
 The patching details can be useful to portal administrators when reviewing configuration and/or submitting support requests.
 
@@ -24,5 +24,4 @@ eg. Running patching tool in Unix or Linux shell
 
 * [Liferay Portal 6.1 - User Guide - Patching Liferay](https://www.liferay.com/documentation/liferay-portal/6.1/user-guide/-/ai/patching-liferay)
 
-
-https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en
+* [Liferay Portal 6.2 - User Guide - Patching Liferay](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en)
