@@ -41,7 +41,7 @@ To
 ** NOTE: Any increase to patching tool JVM may also require increasing heap size for Liferay Portal JVM
 * Insert GC setting "-XX:+UseSerialGC"
 
-##### Sample patching-tool.bat
+##### Sample LIFERAY_HOME/patching-tool/patching-tool.bat
 
 From
 
