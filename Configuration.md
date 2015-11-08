@@ -1,4 +1,10 @@
-## Configuration - Operating Systems
+## Configuration - Java Path
+
+The Liferay Patching Tool Info Portlet runs a Java Process to invoke the patching tool script in a command shell.
+
+The patching tool script requires the PATH to a valid JRE or JDK.
+
+_NOTE: For Microsoft Windows, the default Java command in folder "C:\Windows\System32" does not behave as expected, hence the need for an explicit PATH to a JRE or JDK._
 
 ### Unix / Linux / Mac OS X
 
