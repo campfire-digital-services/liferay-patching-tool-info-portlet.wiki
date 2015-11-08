@@ -8,21 +8,14 @@ The patching tool is only available with Liferay Portal EE. Hence, the Liferay P
 
 Equivalent patching details can be found by running the patching tool from a command shell.
 
-eg.
-
-Running patching tool in Microsoft Windows command shell
+eg. Running patching tool in Microsoft Windows command shell
 
     > cd %LIFERAY_HOME%
     > cd patching-tool
     > patching-tool.bat info
 
-Running patching tool in Unix or Linux shell
+eg. Running patching tool in Unix or Linux shell
     
     % cd $LIFERAY_HOME
     % cd patching-tool
     % patching-tool.sh info
-
-
-
-
-
