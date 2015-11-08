@@ -4,7 +4,7 @@
 
 #### Liferay Portal 6.1 EE Control Panel Home
 
-![LP 6.1 EE Control Panel Home](https://github.com/permeance/liferay-patching-tool-info-portlet/docs/images/liferay-portal/6.1.x/lp-6.1.x-control-panel-info-20151025-annot-800x620.jpg)
+![LP 6.1 EE Control Panel Home](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/docs/images/liferay-portal/6.1.x/lp-6.1.x-control-panel-info-20151025-annot-800x620.jpg)
 
 #### Liferay Portal 6.2 EE Control Panel Home
 
