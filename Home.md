@@ -19,3 +19,7 @@ eg. Running patching tool in Unix or Linux shell
     % cd $LIFERAY_HOME
     % cd patching-tool
     % patching-tool.sh info
+
+## References
+
+* [Liferay Portal 6.1 - User Guide - Patching Liferay](https://www.liferay.com/documentation/liferay-portal/6.1/user-guide/-/ai/patching-liferay)
