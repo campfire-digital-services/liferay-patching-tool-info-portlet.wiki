@@ -64,20 +64,6 @@ Patching tool batch script cannot find java runtime (eg. java.exe).
 
 See [Configuration](https://github.com/permeance/liferay-patching-tool-info-portlet/wiki/Configuration)
 
-#### Solution 2 - Remove JRE check in patching tool batch script (MS Windows + Liferay Portal 6.1)
+#### Solution 2 - Remove default Oracle JRE from PATH (Liferay Portal 6.1 + Microsoft Windows only)
 
-* Update patching tool batch script
-* Remove JRE_HOME setup in patching tool batch script to ensure Liferay Portal is hosted by JRE or JDK defined on PATH and not the JRE packaged with Liferay Portal 6.1
-
-#### Sample patching-tool.bat
-
-Remove
-
-    if exist "%CATALINA_HOME%/jre1.6.0_20/win" (
-            if not "%JAVA_HOME%" == "" (
-                    set JAVA_HOME=
-            )
-
-            set "JRE_HOME=%CATALINA_HOME%/jre1.6.0_20/win"
-    )
-
+See [Configuration](https://github.com/permeance/liferay-patching-tool-info-portlet/wiki/Configuration)
