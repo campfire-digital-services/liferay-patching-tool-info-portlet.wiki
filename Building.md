@@ -4,7 +4,7 @@
 
 Checkout master or branch from GitHub project
 
-eg. Checkout master - Liferay Portal 6.1.20+
+#### Checkout master - Liferay Portal 6.1.20+
 
     $ git clone https://github.com/permeance/liferay-patching-tool-info-portlet.git
     Cloning into 'liferay-patching-tool-info-portlet'...
@@ -12,7 +12,7 @@ eg. Checkout master - Liferay Portal 6.1.20+
     $ git status
     On branch master
 
-eg. Checkout branch 6.1.x - Liferay Portal 6.1.20+
+#### Checkout branch 6.1.x - Liferay Portal 6.1.20+
 
     $ git clone https://github.com/permeance/liferay-patching-tool-info-portlet.git
     Cloning into 'liferay-patching-tool-info-portlet'...
@@ -27,7 +27,7 @@ eg. Checkout branch 6.1.x - Liferay Portal 6.1.20+
     * 6.1.x
       master
 
-eg. Checkout branch 6.2.x - Liferay Portal 6.2.10+
+#### Checkout branch 6.2.x - Liferay Portal 6.2.10+
 
     $ git clone https://github.com/permeance/liferay-patching-tool-info-portlet.git
     Cloning into 'liferay-patching-tool-info-portlet'...
