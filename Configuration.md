@@ -22,8 +22,7 @@ eg.
 
 ## References
 
-* How to set java_home on Windows 10?
-** http://www.mkyong.com/java/how-to-set-java_home-on-windows-10/
+[How to set java_home on Windows 10](http://www.mkyong.com/java/how-to-set-java_home-on-windows-10/)
 
 ## Configuration - Liferay Portal
 
