@@ -1,9 +1,28 @@
 ## Overview
 
-Welcome to the Liferay Patching Tool Info Portlet wiki.
+The Liferay Patching Tool Info portlet captures details from the Liferay Portal Enterprise Edition (EE) patching tool and displays those details in the portlet view.
 
-Refer to these pages for assistance.
+The patching details can be useful to portal administrators when reviewing configuration and/or submitting support requests.
 
-* [Configuration](https://github.com/permeance/liferay-patching-tool-info-portlet/wiki/Configuration)
-* [Troubleshooting](https://github.com/permeance/liferay-patching-tool-info-portlet/wiki/Troubleshooting)
+The patching tool is only available with Liferay Portal EE. Hence, the Liferay Patching Tool Info portlet is only available for Liferay Portal 6.1.x EE and 6.2.x EE.
+
+Equivalent patching details can be found by running the patching tool from a command shell.
+
+eg.
+
+Running patching tool in Microsoft Windows command shell
+
+    > cd %LIFERAY_HOME%
+    > cd patching-tool
+    > patching-tool.bat info
+
+Running patching tool in Unix or Linux shell
+    
+    % cd $LIFERAY_HOME
+    % cd patching-tool
+    % patching-tool.sh info
+
+
+
+
 
