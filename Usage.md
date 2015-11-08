@@ -8,7 +8,7 @@
 
 #### Liferay Portal 6.2 EE Control Panel Home
 
-![LP 6.1 EE Control Panel Home](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/docs/images/liferay-portal/6.1.x/lp-6.1.x-control-panel-info-20151025-annot-800x620.jpg)
+![LP 6.2 EE Control Panel Home](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/docs/images/liferay-portal/6.2.x/lp-6.2.x-control-panel-info-20151025-annot-800x620.jpg)
 
 ### Step 2. Navigate to Patching Tool Info portlet
 
