@@ -1,6 +1,6 @@
 ## Contents
 
-[[_TOC_]]
+[[TOC]]
 
 ## Welcome
 
