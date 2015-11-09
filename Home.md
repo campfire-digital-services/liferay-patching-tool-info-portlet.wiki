@@ -1,3 +1,9 @@
+## Welcome
+
+Welcome to the Liferay Patching Tool Info Portlet wiki.
+
+Please refer to the project overview and child pages for details on configuring and using the portlet.
+
 ## Overview
 
 The Liferay Patching Tool Info portlet captures details from the [Liferay Portal](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide) Enterprise Edition (EE) [patching tool](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en) and displays those details in the portlet view.
@@ -5,8 +11,6 @@ The Liferay Patching Tool Info portlet captures details from the [Liferay Portal
 ![Liferay Portal 6.2 EE Control Panel - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/docs/images/liferay-portal/6.2.x/lp-6.2.x-control-panel-patching-tool-info-20151025-annot-800x620.jpg)
 
 The patching details can be useful to portal administrators when reviewing configuration and/or submitting support requests.
-
-_NOTE: The patching tool is only available with Liferay Portal EE. Hence, the Liferay Patching Tool Info portlet is only available for Liferay Portal 6.1.x EE and 6.2.x EE._
 
 Equivalent patching details can be found by running the patching tool from a command shell.
 
