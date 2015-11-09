@@ -5,16 +5,9 @@
 
 *NOTE: master reflects branch 6.1.x*
 
-#### Liferay Portal 6.1 EE Platforms
-
-Pending.
 
 ### Liferay Portal 6.1 EE : 6.1 EE GA2, GA3 (6.1.20+)
 * GitHub Project Branch 6.1.x
 
 ### Liferay Portal 6.2 EE : 6.2 EE GA1 (6.2.10+)
 * GitHub Project Branch 6.2.x
-
-#### Liferay Portal 6.2 EE Platforms
-
-Pending.
