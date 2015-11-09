@@ -1,3 +1,7 @@
+## Contents
+
+[[_TOC_]]
+
 ## Welcome
 
 Welcome to the Liferay Patching Tool Info Portlet wiki.
