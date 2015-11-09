@@ -9,7 +9,6 @@ Liferay Portal Community Edition (CE) is not supported.
 
 *NOTE: master reflects branch 6.1.x*
 
-
 ### Liferay Portal 6.1 EE : 6.1 EE GA2, GA3 (6.1.20+)
 * GitHub Project Branch 6.1.x
 
