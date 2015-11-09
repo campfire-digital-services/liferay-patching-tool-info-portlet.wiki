@@ -1,9 +1,30 @@
+## Liferay Portal Community Edition (CE)
+
+Liferay Portal Community Edition (CE) is not supported.
+
 ## Liferay Portal Enterprise Edition (EE)
 
-### Liferay Portal 6.1 EE Platforms
+The following Liferay Portal and Platform combinations have been tested.
 
-Pending.
+Cells marked with Y(es) are known to work.
 
-### Liferay Portal 6.2 EE Platforms
+### Liferay Portal 6.1 EE
 
-Pending.
+|   | Oracle JRE 1.7 | Oracle JDK 1.7 | Oracle JRE 1.8 | Oracle JDK 1.8 |
+|---|---|---|---|---|
+| MS Windows 7 |   | Y |   |   |
+| MS Windows 8 |   | Y |   |   |
+| MS Windows 10 |   | Y |   |   |
+| Linux |   |   |   |   |
+| Apple Mac OS X 10.11 |   | Y |   |   |
+
+### Liferay Portal 6.2 EE
+
+|   | Oracle JRE 1.7 | Oracle JDK 1.7 | Oracle JRE 1.8 | Oracle JDK 1.8 |
+|---|---|---|---|---|
+| MS Windows 7 |   |   |   |   |
+| MS Windows 8 |   |   |   |   |
+| MS Windows 10 |   |   |   |   |
+| Linux |   |   |   |   |
+| Apple Mac OS X 10.11 |   |   |   | Y |
+
