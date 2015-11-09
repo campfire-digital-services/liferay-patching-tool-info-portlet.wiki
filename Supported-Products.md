@@ -1,3 +1,7 @@
+## Liferay Portal Community Edition (CE)
+
+Liferay Portal Community Edition (CE) is not supported.
+
 ## Liferay Portal Enterprise Edition (EE)
 
 ### Liferay Portal 6.1 EE : 6.1 EE GA2, GA3 (6.1.20+)
