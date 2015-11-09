@@ -4,6 +4,8 @@ Welcome to the Liferay Patching Tool Info Portlet wiki.
 
 Please refer to child pages for details on configuring and using the portlet.
 
+To get started, see the [[Quickstart]] page.
+
 
 ## Overview
 
