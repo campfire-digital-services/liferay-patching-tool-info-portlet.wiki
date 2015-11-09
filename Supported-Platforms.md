@@ -26,5 +26,5 @@ Cells marked with Y(es) are known to work.
 | MS Windows 8 |   |   |   |   |
 | MS Windows 10 |   |   |   |   |
 | Linux |   |   |   |   |
-| Apple Mac OS X 10.11 |   |   |   | Y |
+| Apple Mac OS X 10.11 |   | Y |   |   |
 
