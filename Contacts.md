@@ -1,5 +1,3 @@
-## Contacts
-
 ## Project Team
 
 ### Terry Mueller 
