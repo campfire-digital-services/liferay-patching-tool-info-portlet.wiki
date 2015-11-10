@@ -10,7 +10,7 @@ Refer to [[Logging]] wiki article.
 * Microsoft Windows 7, 8 (TBC)
 * Microsoft Windows 10
 
-###  Overview 
+### Symptom(s)
 
 The Oracle JDK may fail to run under some runtime environments due to heap or garbage collection settings.
 
@@ -18,14 +18,14 @@ The patching tool portlet runs a process which launches the patching tool portle
 
 Under Microsoft Windows, the parent JVM (eg. Apache Tomcat + Liferay Portal) may fail to launch a new JVM from inside the patching tool script.
 
-This is a known issue and outlined in Oracle support ticket Oracle JDK-7186737.
-
-* [Oracle JDK-7186737 - JVM launch due to parallel garbage collection](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=7186737)
+This is a known issue and outlined in Oracle support ticket [Oracle JDK-7186737 - JVM launch due to parallel garbage collection](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=7186737).
 
 Sample Portal Log Error:
 
-`Error occurred during initialization of VM, Unable to allocate 49152KB bitmaps for parallel garbage collection for the requested 1572864KB heap., "error code: 1"]`
-`Error: Could not create the Java Virtual Machine., Error: A fatal exception has occurred. Program will exit.]`
+```
+Error occurred during initialization of VM, Unable to allocate 49152KB bitmaps for parallel garbage collection for the requested 1572864KB heap., "error code: 1"]
+Error: Could not create the Java Virtual Machine., Error: A fatal exception has occurred. Program will exit.]
+```
 
 ### Solution(s)
 
@@ -38,11 +38,15 @@ NOTE: Assuming Liferay Portal is hosted by Apache Tomcat
 
 From
 
-    set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx1024m -XX:MaxPermSize=256m"
+```
+set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx1024m -XX:MaxPermSize=256m"
+```
 
 To
 
-    set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx2048m -XX:MaxPermSize=512m"
+```
+set "JAVA_OPTS=%JAVA_OPTS% -Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx2048m -XX:MaxPermSize=512m"
+```
 
 #### Solution 2 - Update patching tool batch script
 
@@ -55,11 +59,15 @@ To
 
 From
 
-    java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m -jar lib\patching-tool.jar %*
+```
+java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m -jar lib\patching-tool.jar %*
+```
 
 To
 
-    java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m  -XX:+UseSerialGC  -jar lib\patching-tool.jar %*
+```
+java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m  -XX:+UseSerialGC  -jar lib\patching-tool.jar %*
+```
 
 
 ## Topic - Java is not recognized as an internal command or external command
@@ -68,9 +76,9 @@ To
 
 * Microsoft Windows 7, 8, 10
 
-###  Overview 
+### Symptom(s)
 
-Patching tool batch script cannot find java runtime (eg. java.exe).
+Patching tool batch script cannot find java runtime (eg. java.exe) when run by the patching tool info portlet.
 
 ### Solution(s)
 
