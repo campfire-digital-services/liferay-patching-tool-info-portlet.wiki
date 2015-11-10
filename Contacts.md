@@ -1,5 +1,11 @@
 # Project Team
 
-* [Terry Mueller](mailto:terry.mueller@permeance.com.au?subject=Liferay Patching Tool Info Portlet Query) - terry.mueller@permeance.com.au
-* [Tim Telcik](mailto:tim.telcik@permeance.com.au?subject=Liferay Patching Tool Info Portlet Query) - tim.telcik@permeance.com.au
+## Terry Mueller 
 
+* Email: Terry Mueller [<terry.mueller@permeance.com.au](mailto:terry.mueller@permeance.com.au)
+* Web: https://portal.permeance.com.au/web/terry.mueller
+
+## Tim Telcik
+
+* Email: Tim Telcik [<tim.telcik@permeance.com.au>](mailto:tim.telcik@permeance.com.au)
+* Web: https://portal.permeance.com.au/web/tim.telcik
