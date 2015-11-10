@@ -28,6 +28,11 @@ eg.
     JAVA_HOME=<PATH TO JDK OR JRE>
     PATH=%PATH%;%JAVA_HOME%\bin
 
+### Microsoft Windows Path Configuration References
+
+* [How to set java_home on Windows 10](http://www.mkyong.com/java/how-to-set-java_home-on-windows-10/)
+* [How to fix "java is not recognized as an internal command or external command"](https://bukkit.org/threads/how-to-fix-java-is-not-recognized-as-an-internal-command-or-external-command.139263/)
+
 
 ## Configuration - Liferay Portal 6.1 Default Java Path (JRE)
 
@@ -66,8 +71,3 @@ Not applicable.
 ### Liferay Portal 7.0 EE
 
 Not applicable.
-
-
-## References
-
-* [How to set java_home on Windows 10](http://www.mkyong.com/java/how-to-set-java_home-on-windows-10/)
