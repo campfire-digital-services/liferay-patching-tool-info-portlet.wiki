@@ -8,4 +8,4 @@ NOTE: Before installing (deploying) the Liferay Patching Tool Info Portlet, refe
 
 ### Other Web / Application Servers
 
-Pending.
+* Pending.
