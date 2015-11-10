@@ -7,7 +7,7 @@ The patching details can be useful to portal administrators when reviewing confi
 
 ## Getting Started
 
-To get started, see the [[Quickstart]] page. 
+To get started, refer to the [[Quickstart]] page. 
 
 For more details, refer to the wiki child pages.
 
