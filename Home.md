@@ -1,3 +1,5 @@
+![Liferay Portal Patching Tool Portlet Icon](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/doc/images/icons/permeance-liferay-patching-tool-portlet-icon.png)
+
 ## Overview
 
 The Liferay Patching Tool Info portlet captures details from the [Liferay Portal](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide) Enterprise Edition (EE) [patching tool](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en) and displays those details in the Liferay Portal Control Panel.
