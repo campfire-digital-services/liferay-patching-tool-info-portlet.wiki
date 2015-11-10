@@ -2,6 +2,8 @@
 
 Refer to [[Logging]] wiki article.
 
+_NOTE: Enabling ALL or DEBUG level logging can help to understand the cause of many runtime errors._
+
 
 ## Topic - Oracle JVM fails to launch due to parallel garbage collection
 
@@ -20,7 +22,7 @@ Under Microsoft Windows, the parent JVM (eg. Apache Tomcat + Liferay Portal) may
 
 This is a known issue and outlined in Oracle support ticket [Oracle JDK-7186737 - JVM launch due to parallel garbage collection](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=7186737).
 
-Sample Portal Log Error:
+#### Sample Portal Log Error
 
 ```
 Error occurred during initialization of VM, Unable to allocate 49152KB bitmaps for parallel garbage collection for the requested 1572864KB heap., "error code: 1"]
