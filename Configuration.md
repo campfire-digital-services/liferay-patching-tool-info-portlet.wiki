@@ -61,11 +61,12 @@ To
 
 ### Liferay Portal 6.2 EE
 
-Pending
+Not applicable.
 
 ### Liferay Portal 7.0 EE
 
-Pending.
+Not applicable.
+
 
 ## References
 
