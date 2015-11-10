@@ -1,4 +1,4 @@
-## Configuration - Java Path
+## Configuration - Default Java Path
 
 The Liferay Patching Tool Info Portlet runs a Java Process to invoke the patching tool script in a command shell.
 
@@ -29,7 +29,7 @@ eg.
     PATH=%PATH%;%JAVA_HOME%\bin
 
 
-## Configuration - Liferay Portal
+## Configuration - Liferay Portal 6.1 Default Java Path (JRE)
 
 ### Liferay Portal 6.1 EE + Microsoft Windows
 
