@@ -8,7 +8,7 @@ Select "Control Panel" from site menu item.
 
 ##### Liferay Portal 6.1 EE Control Panel Server
 
-![Liferay Portal 6.2 EE Control Panel Server - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/doc/images/liferay-portal/6.1.x/20151109/lp-6.1.x-control-panel-server-patching-tool-info-annot-800x534-annot.jpg)
+![Liferay Portal 6.2 EE Control Panel Server - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/doc/images/liferay-portal/6.1.x/20151109/lp-6.1.x-control-panel-server-home-800x543-annot.jpg)
 
 ##### Liferay Portal 6.2 EE Control Panel Apps
 
