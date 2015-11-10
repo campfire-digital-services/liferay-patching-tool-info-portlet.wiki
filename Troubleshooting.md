@@ -1,4 +1,9 @@
-## Issue - Oracle JDK-7186737 - JVM launch due to parallel garbage collection
+## Topic - How do I configure logging ?
+
+Refer to [[Logging]] wiki article.
+
+
+## Topic - Oracle JDK-7186737 - JVM launch due to parallel garbage collection
 
 ###  Overview 
 
@@ -52,7 +57,7 @@ To
     java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m  -XX:+UseSerialGC  -jar lib\patching-tool.jar %*
 
 
-## Issue - Java not found
+## Topic - Java not found
 
 ###  Overview 
 
