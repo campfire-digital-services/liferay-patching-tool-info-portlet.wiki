@@ -1,9 +1,5 @@
 ## Contacts
 
-## Support
-
-* Email: Permeance Suppor [<support@permeance.com.au](mailto:support@permeance.com.au)
-
 ## Project Team
 
 ### Terry Mueller 
