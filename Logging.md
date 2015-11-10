@@ -1,8 +1,14 @@
 # Logging Configuration
 
-## Apache Log4j
+## Apache Log4j Overview
 
 The default logging framework used by Liferay Portal is Apache Log4j.
+
+The default logging priority for logging categories is WARN (warning).
+
+To assist with tracing environment or runtime issues, adjust the logging priority to ALL, DEBUG or INFO.
+
+## Liferay Portal Apache Log4j Configuration
 
 To enable custom logging upon startup, add/update file "portal-log4j-ext.xml".
 
