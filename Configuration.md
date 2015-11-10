@@ -1,4 +1,4 @@
-## Configuration - Default Java Path
+## Configuration - Define Java Path
 
 The Liferay Patching Tool Info Portlet runs a Java Process to invoke the patching tool script in a command shell.
 
@@ -34,7 +34,7 @@ eg.
 * [How to fix "java is not recognized as an internal command or external command"](https://bukkit.org/threads/how-to-fix-java-is-not-recognized-as-an-internal-command-or-external-command.139263/)
 
 
-## Configuration - Liferay Portal 6.1 Default Java Path (JRE)
+## Configuration - Remove Liferay Portal 6.1 Default Java Path (JRE)
 
 ### Liferay Portal 6.1 EE + Microsoft Windows
 
