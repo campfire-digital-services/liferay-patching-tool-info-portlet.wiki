@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-NOTE: Before installing (deploying) the Liferay Patching Tool Info Portlet, refer to the [[Configuration]] page.
+_NOTE: Before installing (deploying) the Liferay Patching Tool Info Portlet, refer to the [[Configuration]] page._
 
 ## Liferay Portal + Apache Tomcat Bundle
 
