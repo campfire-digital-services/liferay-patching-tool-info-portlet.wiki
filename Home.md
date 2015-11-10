@@ -4,9 +4,13 @@ The Liferay Patching Tool Info portlet captures details from the [Liferay Portal
 
 The patching details can be useful to portal administrators when reviewing configuration and/or submitting support requests.
 
+
+## Getting Started
+
 To get started, see the [[Quickstart]] page. 
 
 For more details, refer to the wiki child pages.
+
 
 ## Sample Screens
 
