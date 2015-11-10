@@ -1,6 +1,10 @@
 # Logging Configuration
 
-## Liferay Portal 6.1 EE or 6.2 EE + Apache Log4j
+## Apache Log4j
+
+The default logging framework used by Liferay Portal is Apache Log4j.
+
+To enable custom logging upon startup, add/update file "portal-log4j-ext.xml".
 
 * Edit file LIFERAY_HOME/tomcat/lib/ext/META-INF/portal-log4j-ext.xml 
 
@@ -20,4 +24,6 @@
 
 ```
 
+## References
 
+* [How to enable or disable logging on a live Liferay Portal server](https://portal.permeance.com.au/web/tim.telcik/home/-/blogs/how-to-enable-or-disable-logging-on-a-live-liferay-portal-server)
