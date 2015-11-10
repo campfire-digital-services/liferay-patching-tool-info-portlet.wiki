@@ -1,8 +1,18 @@
-# Logging Configuration
+# Background
+
+## Why Use Logging ?
+
+Enabling ALL or DEBUG level logging can help to understand the cause of many runtime errors.
+
+Using verbose logging is recommended when diagnosing issues.
+
+# Liferay Portal Logging Configuration
 
 ## Apache Log4j Overview
 
-The default logging framework used by Liferay Portal is Apache Log4j.
+The default logging framework used by Liferay Portal is Apache Log4j. 
+
+_NOTE: Liferay Portal can also be configured to use SLF4J, but that is outside the scope of this wiki._
 
 The default logging priority for logging categories is WARN (warning).
 
