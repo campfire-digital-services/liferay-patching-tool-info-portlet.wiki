@@ -11,7 +11,7 @@ For more details, refer to the wiki child pages.
 ## Sample Screens
 
 ### Liferay Portal 6.1 EE Control Panel Server
-![Liferay Portal 6.2 EE Control Panel Server - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/docs/images/liferay-portal/6.1.x/20151109/lp-6.1.x-control-panel-server-patching-tool-info-annot-800x534-annot.jpg)
+![Liferay Portal 6.2 EE Control Panel Server - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/doc/images/liferay-portal/6.1.x/20151109/lp-6.1.x-control-panel-server-patching-tool-info-annot-800x534-annot.jpg)
 
 ### Liferay Portal 6.2 EE Control Panel Apps
-![Liferay Portal 6.2 EE Control Panel Apps - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/docs/images/liferay-portal/6.2.x/20151109/lp-6.2.x-control-panel-apps-patching-tool-info-800x546-annot.jpg)
+![Liferay Portal 6.2 EE Control Panel Apps - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/doc/images/liferay-portal/6.2.x/20151109/lp-6.2.x-control-panel-apps-patching-tool-info-800x546-annot.jpg)
