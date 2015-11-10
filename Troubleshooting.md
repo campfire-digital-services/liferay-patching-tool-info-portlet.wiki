@@ -3,7 +3,12 @@
 Refer to [[Logging]] wiki article.
 
 
-## Topic - Oracle JDK-7186737 - JVM launch due to parallel garbage collection
+## Topic - Oracle JVM fails to launch due to parallel garbage collection
+
+### Affected Platforms
+
+* Microsoft Windows 7, 8 (TBC)
+* Microsoft Windows 10
 
 ###  Overview 
 
@@ -57,7 +62,11 @@ To
     java -Xmx1024m -Xms512m -XX:MaxPermSize=512m -XX:PermSize=256m  -XX:+UseSerialGC  -jar lib\patching-tool.jar %*
 
 
-## Topic - Java not found
+## Topic - Java is not recognized as an internal command or external command
+
+### Affected Platforms
+
+* Microsoft Windows 7, 8, 10
 
 ###  Overview 
 
