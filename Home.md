@@ -8,4 +8,4 @@ The patching details can be useful to portal administrators when reviewing confi
 
 To get started, see the [[Quickstart]] page. 
 
-For more details, refer to the child pages.
+For more details, refer to the wiki child pages.
