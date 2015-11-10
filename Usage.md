@@ -36,3 +36,5 @@ Select "Patching Tool Info" menu item.
 ### Step 4. (Optional) Refresh patching tool info details.
 
 Click "Refresh" button.
+
+The portlet will reload and display the current patching details.
