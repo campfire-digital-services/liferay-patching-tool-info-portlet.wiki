@@ -5,6 +5,62 @@ Refer to [[Logging]] wiki article.
 _NOTE: Enabling ALL or DEBUG level logging can help to understand the cause of many runtime errors._
 
 
+## Topic - Patching Tool Info portlet displays message "The 'default' profile has not been configured"
+
+### Affected Products
+
+* Liferay Portal 6.1 EE
+
+### Symptom(s)
+
+Patching Tool Info portlet displays message "The 'default' profile has not been configured"
+
+eg.
+
+```
+The 'default' profile has not been configured. Please run patcher-tool with 'auto-discovery' command for automatic configuration.
+```
+
+This error message is displayed when the patching tool is missing a default profile.
+
+Liferay Portal 6.1 EE may be missing the default profile for the patching tool.
+
+
+### Solutions(s)
+
+#### Configure patching tool with a default profile.
+
+* Generate default profile details using patching tool
+
+```
+ ./patching-tool.sh auto-discovery
+Directory is not set in command line, using ../
+Auto discovery looks for portal segments. The selected directory is "../".
+The system found more possible locations. Please include only one line per property in your configuration. If you need to patch more Liferay instances, please use profiles.
+The configuration hasn't been saved. Please save this to the default.properties file:
+patching.mode=binary
+jdk.version=jdk6
+war.path=../tomcat/webapps/ROOT/
+war.path=../tomcat-7.0.27/webapps/ROOT/
+global.lib.path=../tomcat/lib/ext/
+global.lib.path=../tomcat-7.0.27/lib/ext/
+```
+
+* Update "default.properties" file with default profile details 
+
+eg.
+
+FILE: $LIFERAY_HOME/patching-tool default.properties
+
+```
+patching.mode=binary
+jdk.version=jdk6
+war.path=../tomcat/webapps/ROOT/
+war.path=../tomcat-7.0.27/webapps/ROOT/
+global.lib.path=../tomcat/lib/ext/
+global.lib.path=../tomcat-7.0.27/lib/ext/
+```
+
 ## Topic - Oracle JVM fails to launch due to parallel garbage collection
 
 ### Affected Platforms
