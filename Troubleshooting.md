@@ -206,3 +206,33 @@ FILE: LIFERAY_HOME/patching-tool/default.properties
 ```
 update.cache=false
 ```
+
+## Topic - Patching Tool Info portlet deploys but is not available in Liferay Portal Control Panel
+
+### Affected Products
+
+* Liferay Portal 6.1 EE
+
+### Symptom(s)
+
+* Patching Tool Info portlet deploys but is not available in Liferay Portal Control Panel.
+
+* Portal log contains deployment error similar to the following entries:
+
+```
+2015-11-16 15:58:57,155 INFO  [PluginPackageUtil:?] Reading plugin package for liferay-patching-tool-info-portlet
+2015-11-16 15:58:57,299 ERROR [PortletBagFactory:?] java.lang.UnsupportedClassVersionError: au/com/permeance/liferay/portlet/patchingtoolinfo/PatchingToolInfoMVCPortlet : Unsupported major.minor version 51.0 (unable to load class au.com.permeance.liferay.portlet.patchingtoolinfo.PatchingToolInfoMVCPortlet)
+java.lang.UnsupportedClassVersionError: au/com/permeance/liferay/portlet/patchingtoolinfo/PatchingToolInfoMVCPortlet : Unsupported major.minor version 51.0 (unable to load class au.com.permeance.liferay.portlet.patchingtoolinfo.PatchingToolInfoMVCPortlet)
+
+```
+
+* Portal log message "Unsupported major.minor version 51.0" indicates compatibility issue between installed JRE/JDK and plugin classes.
+** NOTE: Plugin classes are compiled with Oracle JDK 1.7.x and are not compatible with (Oracle) JRE/JDK 1.6.x
+
+### Solution(s)
+
+#### Solution 1 - Upgrade JRE/JDK from (Oracle) 1.6.x to 1.7.x
+
+Upgrade JRE/JDK from (Oracle) 1.6.x to 1.7.x.
+
+_NOTE: Oracle JRE/JDK 1.7.x is recommended._
