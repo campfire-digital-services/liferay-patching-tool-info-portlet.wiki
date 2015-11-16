@@ -1,5 +1,11 @@
 ## Topic - How do I configure logging ?
 
+### Affected Products
+
+* Liferay Portal 6.1 EE, 6.2 EE
+
+### Solution(s)
+
 Refer to [[Logging]] wiki article.
 
 _NOTE: Enabling ALL or DEBUG level logging can help to understand the cause of many runtime errors._
