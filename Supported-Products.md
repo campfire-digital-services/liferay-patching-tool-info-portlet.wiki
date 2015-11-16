@@ -1,8 +1,8 @@
 ## Supported Products
 
-The [patching tool](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en) is a command line tool packaged with Liferay Portal EE. Hence, the Liferay Patching Tool Info portlet is only available for Liferay Portal 6.1.x EE and 6.2.x EE.
-
 ## Liferay Portal
+
+The [patching tool](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en) is a command line tool packaged with Liferay Portal EE. Hence, the Liferay Patching Tool Info portlet is only available for Liferay Portal 6.1.x EE and 6.2.x EE.
 
 ### Liferay Portal Community Edition (CE)
 
@@ -24,6 +24,6 @@ Liferay Portal Community Edition (CE) is not supported.
 
 * See [[Source]] for access to GitHub Project Branch 6.2.x
 
-### Liferay Patching Tool
+## Liferay Patching Tool
 
 * The Liferay Portal Patching Info Portlet has been tested with Liferay Patching Tool versions 7 to 21 across Liferay Portal 6.1 EE and 6.2 EE.
