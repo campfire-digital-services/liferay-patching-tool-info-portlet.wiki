@@ -147,3 +147,56 @@ See [Configuration](https://github.com/permeance/liferay-patching-tool-info-port
 #### Solution 2 - Remove default Oracle JRE from PATH (Liferay Portal 6.1 + Microsoft Windows only)
 
 See [Configuration](https://github.com/permeance/liferay-patching-tool-info-portlet/wiki/Configuration)
+
+
+## Topic - Patching Tool Info portlet displays message "Cache cannot be updated: Connection refused: connect"
+
+### Affected Products
+
+* Liferay Portal 6.1 EE, 6.2 EE
+
+### Symptom(s)
+
+Patching Tool Info portlet displays message:
+
+```
+-----------------------------------------------------------------
+Cache cannot be updated: Connection refused: connect
+You can turn off the cache update from remote server by setting the 'update.cache' property to 'false' in the Patching Tool configuration
+Some information will not be available 
+Loading product and patch information... 
+Product information:
+* installation type: binary
+* build number: 6210
+* service pack version:
+- available SP version: Not available
+- installable SP version: Not available
+* patching-tool version: 21
+* time: 2015-10-27 01:26Z
+* plugins: Calendar EE Portlet, Kaleo Designer EE Portlet, Kaleo Forms EE Portlet, Kaleo Workflow EE Web, Marketplace EE Portlet, Notifications EE Portlet, OpenSocial Gadget EE Portlet, Resources Importer EE Web, Sync Admin EE Portlet, Sync Connector EE Web, Web Form EE Portlet, patching-tool-info Portlet
+
+Currently installed patches: portal-71-6210
+
+Available patches: portal-71-6210
+
+Detailed patch list:
+[*I] portal-71-6210 :: Installed; Will be installed. :: Built for LIFERAY 
+```
+
+### Solution(s)
+
+#### Solution 1 - Ignore warning message
+
+This message should not affect the generation of patching info and can be safely ignored.
+
+#### Solution 2 - Update patching tool profile properties
+
+Update patching tool profile properties file (eg. default.properties) with property "update.cache"
+
+eg.
+
+FILE: LIFERAY_HOME/patching-tool/default.properties
+
+```
+update.cache=false
+```
