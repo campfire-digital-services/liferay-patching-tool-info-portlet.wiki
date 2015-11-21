@@ -226,9 +226,9 @@ java.lang.UnsupportedClassVersionError: au/com/permeance/liferay/portlet/patchin
 
 ```
 
-* Portal log message "Unsupported major.minor version 51.0" indicates compatibility issue between installed JRE/JDK and plugin classes.
+* Portal log message "Unsupported major.minor version 51.0" indicates plugin classes were compiled with (Oracle) JDK 1.7 (Java byte code version 51.0), but are running on a JVM that does not support that version.
 
-* Plugin classes are compiled with Oracle JDK 1.7.x and are not compatible with (Oracle) JRE/JDK 1.6.x
+* This issue should not occur in Patching Tool Info version 1.0.0, as plugin classes are compiled with Oracle JDK 1.6.x and are compatible with (Oracle) JRE/JDK 1.6.x, JRE/JDK 1.7.x and JRE/JDK 1.8.x.
 
 ### Solution(s)
 
