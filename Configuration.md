@@ -10,7 +10,7 @@ _NOTE: The Oracle JRE or Oracle JDK is recommended. The OpenJDK presents unexpec
 
 ### Unix / Linux / Mac OS X
 
-* Edit system profile or user profile resource script (eg. .bashrc)
+* Edit system profile or user profile resource script (e.g. "$HOME/.bashrc")
 * Add/update PATH with path to (Oracle) JDK or (Oracle) JRE
 
 eg.
