@@ -1,6 +1,6 @@
 ## Configuration - Define Java Path
 
-The Liferay Patching Tool Info Portlet runs a Java Process to invoke the patching tool script in a command shell.
+The Liferay Patching Tool Info Portlet launches an operating system command shell to run the patching tool script.
 
 The patching tool script requires the PATH to a valid JRE or JDK.
 
