@@ -6,13 +6,13 @@ eg. Running patching tool in Microsoft Windows command shell
 
     > cd %LIFERAY_HOME%
     > cd patching-tool
-    > patching-tool.bat info
+    > patching-tool info
 
 eg. Running patching tool in Unix or Linux shell
     
     % cd $LIFERAY_HOME
     % cd patching-tool
-    % patching-tool.sh info
+    % ./patching-tool.sh info
 
 ## Liferay Patching Tool References
 
