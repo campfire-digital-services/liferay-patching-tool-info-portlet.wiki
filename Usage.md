@@ -33,7 +33,7 @@ Select "Patching Tool Info" menu item.
 ![Liferay Portal 6.2 EE Control Panel Apps - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/doc/images/liferay-portal/6.2.x/20151109/lp-6.2.x-control-panel-apps-patching-tool-info-800x546-annot.jpg)
 
 
-### Step 4. (Optional) Refresh patching tool info details.
+### Step 4. Refresh patching tool info details (Optional).
 
 Click "Refresh" button.
 
