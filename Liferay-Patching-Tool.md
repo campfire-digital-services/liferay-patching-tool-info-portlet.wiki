@@ -16,5 +16,5 @@ eg. Running patching tool in Unix or Linux shell
 
 ## Liferay Patching Tool References
 
-* [Liferay Portal 6.1 - User Guide - Patching Liferay](https://www.liferay.com/documentation/liferay-portal/6.1/user-guide/-/ai/patching-liferay)
-* [Liferay Portal 6.2 - User Guide - Patching Liferay](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en)
+* [Liferay Portal 6.1 - User Guide - Patching Liferay](https://dev.liferay.com/discover/portal/-/knowledge_base/6-1/patching-liferay)
+* [Liferay Portal 6.2 - User Guide - Patching Liferay](https://dev.liferay.com/discover/deployment/-/knowledge_base/6-2/patching-liferay)
