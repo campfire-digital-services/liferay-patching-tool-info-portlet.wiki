@@ -22,6 +22,10 @@ Liferay Portal Community Edition (CE) is not supported.
 
 * See [[Source]] for access to GitHub Project Branch 6.2.x
 
+#### Liferay Portal 7.0 DXP (EE) : 7.0 DXP (EE) GA1 (7.0.10+)
+
+* See [[Source]] for access to GitHub Project Branch 6.2.x
+
 ## Liferay Patching Tool
 
 * The Liferay Portal Patching Info Portlet has been tested with Liferay Patching Tool versions 7 to 21 across Liferay Portal 6.1 EE and 6.2 EE.
