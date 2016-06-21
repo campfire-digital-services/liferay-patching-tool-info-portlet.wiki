@@ -33,7 +33,7 @@ Cells marked with Y(es) are known to work.
 
 |   | Oracle JRE 1.6 | Oracle JDK 1.6 | Oracle JRE 1.7 | Oracle JDK 1.7 | Oracle JRE 1.8 | Oracle JDK 1.8 |
 |---|---|---|---|---|---|---|
-| MS Windows 7 |   |   |  | Y |   |   |
+| MS Windows 7 |   |   |  |  |   |   |
 | MS Windows 8 |   |   |  |   |   |   |
 | MS Windows 10 |   |   |  |   |   |   |
 | Linux |   |   |  |  |   |   |
