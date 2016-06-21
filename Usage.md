@@ -19,6 +19,9 @@ Select "Patching Tool Info" menu item.
 
 ![Liferay Portal 6.2 EE Control Panel Apps - Patching Tool Info](https://raw.githubusercontent.com/permeance/liferay-patching-tool-info-portlet/master/doc/images/liferay-portal/6.2.x/20151109/lp-6.2.x-control-panel-apps-home-800x489-annot.jpg)
 
+##### Liferay Portal 7.0 DXP (EE) Control Panel Configuration
+
+![Liferay Portal 7.0 DXP (EE) Control Panel Configuration - Patching Tool Info](https://github.com/permeance/liferay-patching-tool-info-portlet/blob/7.0.x/doc/images/liferay-portal/7.0.x/20160621/lp-7.0.x-control-panel-configuration-home-800x434-annot.jpg)
 
 ### Step 3. View patching tool info details.
 
