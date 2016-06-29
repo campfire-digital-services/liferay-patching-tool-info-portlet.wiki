@@ -1,9 +1,9 @@
 ## Liferay Portal
 
-The [patching tool](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en) is a command line tool packaged with Liferay Portal EE and DXP. Hence, the Liferay Patching Tool Info portlet is only available for the following Liferay products:
+The [patching tool](https://www.liferay.com/documentation/liferay-portal/6.2/user-guide/-/ai/patching-liferay-liferay-portal-6-2-user-guide-18-en) is a command line tool packaged with Liferay Portal EE and Liferay DXP. Hence, the Liferay Patching Tool Info portlet is only available for the following Liferay products:
 * Liferay Portal 6.1.x EE 
 * Liferay Portal 6.2.x EE 
-* Liferay Portal 7.0.x DXP (EE) 
+* Liferay DXP 7.0.x EE 
 
 ### Liferay Portal Community Edition (CE)
 
@@ -25,7 +25,7 @@ Liferay Portal Community Edition (CE) is not supported.
 
 * See [[Source]] for access to GitHub Project Branch 6.2.x
 
-#### Liferay Portal 7.0 DXP (EE) : 7.0 DXP (EE) GA1 (7.0.10+)
+#### Liferay DXP 7.0 EE : 7.0 DXP (EE) GA1 (7.0.10+)
 
 * See [[Source]] for access to GitHub Project Branch 7.0.x
 
